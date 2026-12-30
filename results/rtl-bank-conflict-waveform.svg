@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="696" viewBox="0 0 1200 696" role="img" aria-label="Actual ModelSim timing diagram for the strided bank-conflict test">
+<rect x="0" y="0" width="1200" height="696" rx="0" fill="#f4f7fb"/>
+<rect x="30" y="93" width="1140" height="566" rx="10" fill="white"/>
+<text x="35" y="40" font-size="27" font-family="Arial,sans-serif" fill="#15283f" text-anchor="start" font-weight="700">SIMT compute core — actual RTL timing capture</text>
+<text x="35" y="65" font-size="15" font-family="Arial,sans-serif" fill="#415b72" text-anchor="start" font-weight="400">Bank-conflict test (case 2) | 31 cycles · 32 memory requests · 56 cumulative deferrals</text>
+<line x1="206.5151515151515" y1="120" x2="206.5151515151515" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="206.5151515151515" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">0</text>
+<line x1="264.57575757575756" y1="120" x2="264.57575757575756" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="264.57575757575756" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">20</text>
+<line x1="322.6363636363636" y1="120" x2="322.6363636363636" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="322.6363636363636" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">40</text>
+<line x1="380.6969696969697" y1="120" x2="380.6969696969697" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="380.6969696969697" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">60</text>
+<line x1="438.75757575757575" y1="120" x2="438.75757575757575" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="438.75757575757575" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">80</text>
+<line x1="496.8181818181818" y1="120" x2="496.8181818181818" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="496.8181818181818" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">100</text>
+<line x1="554.8787878787879" y1="120" x2="554.8787878787879" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="554.8787878787879" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">120</text>
+<line x1="612.939393939394" y1="120" x2="612.939393939394" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="612.939393939394" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">140</text>
+<line x1="671" y1="120" x2="671" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="671" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">160</text>
+<line x1="729.060606060606" y1="120" x2="729.060606060606" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="729.060606060606" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">180</text>
+<line x1="787.1212121212121" y1="120" x2="787.1212121212121" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="787.1212121212121" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">200</text>
+<line x1="845.1818181818181" y1="120" x2="845.1818181818181" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="845.1818181818181" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">220</text>
+<line x1="903.2424242424242" y1="120" x2="903.2424242424242" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="903.2424242424242" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">240</text>
+<line x1="961.3030303030303" y1="120" x2="961.3030303030303" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="961.3030303030303" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">260</text>
+<line x1="1019.3636363636364" y1="120" x2="1019.3636363636364" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="1019.3636363636364" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">280</text>
+<line x1="1077.4242424242425" y1="120" x2="1077.4242424242425" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="1077.4242424242425" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">300</text>
+<line x1="1135.4848484848485" y1="120" x2="1135.4848484848485" y2="627" stroke="#e1e7ef" stroke-width="1" />
+<text x="1135.4848484848485" y="646" font-size="11" font-family="Arial,sans-serif" fill="#637890" text-anchor="middle" font-weight="400">320</text>
+<line x1="206.5151515151515" y1="120" x2="206.5151515151515" y2="627" stroke="#2873c0" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="1120.969696969697" y1="120" x2="1120.969696969697" y2="627" stroke="#158157" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="210.5151515151515" y="113" font-size="12" font-family="Arial,sans-serif" fill="#2365a8" text-anchor="start" font-weight="400">Start</text>
+<text x="1116.969696969697" y="113" font-size="12" font-family="Arial,sans-serif" fill="#158157" text-anchor="end" font-weight="400">Done</text>
+<text x="177" y="146" font-size="13" font-family="Arial,sans-serif" fill="#2c4156" text-anchor="end" font-weight="700">Clock</text>
+<line x1="192" y1="154" x2="1150" y2="154" stroke="#e1e7ef" stroke-width="1" />
+<path d="M 192 130 H 206.5151515151515 V 154 H 221.03030303030303 V 130 H 235.54545454545456 V 154 H 250.06060606060606 V 130 H 264.57575757575756 V 154 H 279.0909090909091 V 130 H 293.6060606060606 V 154 H 308.1212121212121 V 130 H 322.6363636363636 V 154 H 337.1515151515151 V 130 H 351.66666666666663 V 154 H 366.1818181818182 V 130 H 380.6969696969697 V 154 H 395.21212121212125 V 130 H 409.72727272727275 V 154 H 424.24242424242425 V 130 H 438.75757575757575 V 154 H 453.27272727272725 V 130 H 467.7878787878788 V 154 H 482.3030303030303 V 130 H 496.8181818181818 V 154 H 511.3333333333333 V 130 H 525.8484848484849 V 154 H 540.3636363636364 V 130 H 554.8787878787879 V 154 H 569.3939393939394 V 130 H 583.909090909091 V 154 H 598.4242424242425 V 130 H 612.939393939394 V 154 H 627.4545454545455 V 130 H 641.969696969697 V 154 H 656.4848484848485 V 130 H 671 V 154 H 685.5151515151515 V 130 H 700.030303030303 V 154 H 714.5454545454545 V 130 H 729.060606060606 V 154 H 743.5757575757576 V 130 H 758.0909090909091 V 154 H 772.6060606060606 V 130 H 787.1212121212121 V 154 H 801.6363636363636 V 130 H 816.1515151515151 V 154 H 830.6666666666666 V 130 H 845.1818181818181 V 154 H 859.6969696969697 V 130 H 874.2121212121212 V 154 H 888.7272727272727 V 130 H 903.2424242424242 V 154 H 917.7575757575758 V 130 H 932.2727272727273 V 154 H 946.7878787878788 V 130 H 961.3030303030303 V 154 H 975.8181818181819 V 130 H 990.3333333333334 V 154 H 1004.8484848484849 V 130 H 1019.3636363636364 V 154 H 1033.878787878788 V 130 H 1048.3939393939395 V 154 H 1062.909090909091 V 130 H 1077.4242424242425 V 154 H 1091.939393939394 V 130 H 1106.4545454545455 V 154 H 1120.969696969697 V 130 H 1135.4848484848485 V 154 H 1150 V 130 H 1150" fill="none" stroke="#16855a" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="177" y="193" font-size="13" font-family="Arial,sans-serif" fill="#2c4156" text-anchor="end" font-weight="700">Start</text>
+<line x1="192" y1="201" x2="1150" y2="201" stroke="#e1e7ef" stroke-width="1" />
+<path d="M 192 201 H 206.5151515151515 V 177 H 235.54545454545456 V 201 H 1150" fill="none" stroke="#16855a" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="177" y="240" font-size="13" font-family="Arial,sans-serif" fill="#2c4156" text-anchor="end" font-weight="700">Running</text>
+<line x1="192" y1="248" x2="1150" y2="248" stroke="#e1e7ef" stroke-width="1" />
+<path d="M 192 248 H 221.03030303030303 V 224 H 1120.969696969697 V 248 H 1150" fill="none" stroke="#16855a" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="177" y="287" font-size="13" font-family="Arial,sans-serif" fill="#2c4156" text-anchor="end" font-weight="700">Memory busy</text>
+<line x1="192" y1="295" x2="1150" y2="295" stroke="#e1e7ef" stroke-width="1" />
+<path d="M 192 295 H 424.24242424242425 V 271 H 656.4848484848485 V 295 H 685.5151515151515 V 271 H 917.7575757575758 V 295 H 975.8181818181819 V 271 H 1004.8484848484849 V 295 H 1033.878787878788 V 271 H 1062.909090909091 V 295 H 1150" fill="none" stroke="#16855a" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="177" y="334" font-size="13" font-family="Arial,sans-serif" fill="#2c4156" text-anchor="end" font-weight="700">Done</text>
+<line x1="192" y1="342" x2="1150" y2="342" stroke="#e1e7ef" stroke-width="1" />
+<path d="M 192 342 H 1120.969696969697 V 318 H 1150" fill="none" stroke="#16855a" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="177" y="389" font-size="13" font-family="Arial,sans-serif" fill="#2c4156" text-anchor="end" font-weight="700">Pending lanes</text>
+<text x="187" y="372" font-size="10" font-family="Arial,sans-serif" fill="#64748b" text-anchor="end" font-weight="400">8</text>
+<text x="187" y="427" font-size="10" font-family="Arial,sans-serif" fill="#64748b" text-anchor="end" font-weight="400">0</text>
+<line x1="192" y1="371" x2="1150" y2="371" stroke="#d8e0eb" stroke-width="1" />
+<line x1="192" y1="424" x2="1150" y2="424" stroke="#d8e0eb" stroke-width="1" />
+<path d="M 192 424 H 424.24242424242425 V 371 H 453.27272727272725 V 377.625 H 482.3030303030303 V 384.25 H 511.3333333333333 V 390.875 H 540.3636363636364 V 397.5 H 569.3939393939394 V 404.125 H 598.4242424242425 V 410.75 H 627.4545454545455 V 417.375 H 656.4848484848485 V 424 H 685.5151515151515 V 371 H 714.5454545454545 V 377.625 H 743.5757575757576 V 384.25 H 772.6060606060606 V 390.875 H 801.6363636363636 V 397.5 H 830.6666666666666 V 404.125 H 859.6969696969697 V 410.75 H 888.7272727272727 V 417.375 H 917.7575757575758 V 424 H 975.8181818181819 V 371 H 1004.8484848484849 V 424 H 1033.878787878788 V 371 H 1062.909090909091 V 424 H 1150" fill="none" stroke="#3275c8" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="177" y="466" font-size="13" font-family="Arial,sans-serif" fill="#2c4156" text-anchor="end" font-weight="700">Mem. requests</text>
+<text x="187" y="449" font-size="10" font-family="Arial,sans-serif" fill="#64748b" text-anchor="end" font-weight="400">32</text>
+<text x="187" y="504" font-size="10" font-family="Arial,sans-serif" fill="#64748b" text-anchor="end" font-weight="400">0</text>
+<line x1="192" y1="448" x2="1150" y2="448" stroke="#d8e0eb" stroke-width="1" />
+<line x1="192" y1="501" x2="1150" y2="501" stroke="#d8e0eb" stroke-width="1" />
+<path d="M 192 501 H 424.24242424242425 V 487.75 H 685.5151515151515 V 474.5 H 975.8181818181819 V 461.25 H 1033.878787878788 V 448 H 1150" fill="none" stroke="#3275c8" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="177" y="543" font-size="13" font-family="Arial,sans-serif" fill="#2c4156" text-anchor="end" font-weight="700">Bank deferrals</text>
+<text x="187" y="526" font-size="10" font-family="Arial,sans-serif" fill="#64748b" text-anchor="end" font-weight="400">56</text>
+<text x="187" y="581" font-size="10" font-family="Arial,sans-serif" fill="#64748b" text-anchor="end" font-weight="400">0</text>
+<line x1="192" y1="525" x2="1150" y2="525" stroke="#d8e0eb" stroke-width="1" />
+<line x1="192" y1="578" x2="1150" y2="578" stroke="#d8e0eb" stroke-width="1" />
+<path d="M 192 578 H 453.27272727272725 V 571.375 H 482.3030303030303 V 565.6964285714286 H 511.3333333333333 V 560.9642857142857 H 540.3636363636364 V 557.1785714285714 H 569.3939393939394 V 554.3392857142857 H 598.4242424242425 V 552.4464285714286 H 627.4545454545455 V 551.5 H 714.5454545454545 V 544.875 H 743.5757575757576 V 539.1964285714286 H 772.6060606060606 V 534.4642857142857 H 801.6363636363636 V 530.6785714285714 H 830.6666666666666 V 527.8392857142857 H 859.6969696969697 V 525.9464285714286 H 888.7272727272727 V 525 H 1150" fill="none" stroke="#d88933" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="671" y="654" font-size="13" font-family="Arial,sans-serif" fill="#34475d" text-anchor="middle" font-weight="400">Time relative to test start (ns)</text>
+<text x="35" y="683" font-size="12" font-family="Arial,sans-serif" fill="#50647c" text-anchor="start" font-weight="400">Source: actual ModelSim VCD, case 2. Time scale is the testbench clock, not measured FPGA Fmax.</text>
+</svg>

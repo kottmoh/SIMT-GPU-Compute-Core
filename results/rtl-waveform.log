@@ -1,0 +1,53 @@
+# if {![file exists work]} {vlib work}
+# vlog -sv rtl/simt_core.sv tb/tb_simt_core.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 15:54:18 on Dec 30,2026
+# vlog -reportprogress 300 -sv rtl/simt_core.sv tb/tb_simt_core.sv 
+# -- Compiling module simt_core
+# -- Compiling module tb_simt_core
+# 
+# Top level modules:
+# 	tb_simt_core
+# End time: 15:54:18 on Dec 30,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -onfinish stop -voptargs=+acc work.tb_simt_core
+# vsim -onfinish stop -voptargs="+acc" work.tb_simt_core 
+# Start time: 15:54:19 on Dec 30,2026
+# Loading sv_std.std
+# Loading work.tb_simt_core
+# Loading work.simt_core
+# catch {delete wave *}
+# 0
+# add wave -divider {Host control}
+# add wave sim:/tb_simt_core/clk sim:/tb_simt_core/start sim:/tb_simt_core/running sim:/tb_simt_core/done sim:/tb_simt_core/fault
+# add wave -divider {Warp scheduling}
+# add wave -radix unsigned sim:/tb_simt_core/dut/rr sim:/tb_simt_core/dut/candidate
+# add wave -radix hexadecimal sim:/tb_simt_core/dut/instr
+# add wave -radix binary sim:/tb_simt_core/dut/halted sim:/tb_simt_core/dut/waiting
+# add wave -divider {Banked memory}
+# add wave sim:/tb_simt_core/dut/mem_busy
+# add wave -radix binary sim:/tb_simt_core/dut/mem_pending
+# add wave -radix unsigned sim:/tb_simt_core/memory_requests sim:/tb_simt_core/memory_service_cycles sim:/tb_simt_core/bank_deferrals
+# add wave -divider {Execution counters}
+# add wave -radix unsigned sim:/tb_simt_core/cycles sim:/tb_simt_core/issued sim:/tb_simt_core/lane_slots
+# vcd file results/rtl-waveform.vcd
+# vcd add sim:/tb_simt_core/clk sim:/tb_simt_core/start sim:/tb_simt_core/running sim:/tb_simt_core/done sim:/tb_simt_core/fault
+# vcd add sim:/tb_simt_core/dut/rr sim:/tb_simt_core/dut/candidate sim:/tb_simt_core/dut/instr sim:/tb_simt_core/dut/mem_busy sim:/tb_simt_core/dut/mem_pending
+# vcd add sim:/tb_simt_core/cycles sim:/tb_simt_core/issued sim:/tb_simt_core/lane_slots sim:/tb_simt_core/memory_requests sim:/tb_simt_core/memory_service_cycles sim:/tb_simt_core/bank_deferrals
+# run -all
+# RTL PASS case=0 cycles=17 issued=12 lane_slots=96 memory_requests=48 service_cycles=6 bank_deferrals=0
+# RTL PASS case=1 cycles=22 issued=20 lane_slots=128 memory_requests=16 service_cycles=2 bank_deferrals=0
+# RTL PASS case=2 cycles=31 issued=14 lane_slots=112 memory_requests=32 service_cycles=18 bank_deferrals=56
+# RTL PASS case=3 cycles=28 issued=20 lane_slots=160 memory_requests=80 service_cycles=10 bank_deferrals=0
+# RTL PASS case=4 cycles=34 issued=32 lane_slots=176 memory_requests=16 service_cycles=2 bank_deferrals=0
+# RTL PASS case=5 cycles=18 issued=16 lane_slots=128 memory_requests=16 service_cycles=2 bank_deferrals=0
+# RTL PASS case=6 cycles=3 issued=2 lane_slots=16 memory_requests=0 service_cycles=0 bank_deferrals=0
+# RTL PASS case=7 cycles=1 issued=0 lane_slots=0 memory_requests=0 service_cycles=0 bank_deferrals=0
+# RTL TEST SUMMARY: 8/8 cases passed, 0 failures
+# ** Note: $finish    : tb/tb_simt_core.sv(82)
+#    Time: 29626 ns  Iteration: 0  Instance: /tb_simt_core
+# Break in Module tb_simt_core at tb/tb_simt_core.sv line 82
+# vcd flush
+# wave zoom full
+# 0 ps
+# 31107300 ps

@@ -1,0 +1,100 @@
+{
+  "status": "RTL SIMULATION VERIFIED",
+  "simulator": "ModelSim Intel FPGA Edition 2020.1",
+  "compiler_errors": 0,
+  "compiler_warnings": 0,
+  "tests_passed": 8,
+  "tests_total": 8,
+  "checked_memory_words": 2048,
+  "verification_scope": "Functional and counter comparison only; no FPGA synthesis, timing, resource utilization or hardware measurement.",
+  "tests": [
+    {
+      "id": 0,
+      "cycles": 17,
+      "issued": 12,
+      "lane_slots": 96,
+      "memory_requests": 48,
+      "memory_service_cycles": 6,
+      "bank_deferrals": 0,
+      "name": "vector_add",
+      "checked_memory_words": 256
+    },
+    {
+      "id": 1,
+      "cycles": 22,
+      "issued": 20,
+      "lane_slots": 128,
+      "memory_requests": 16,
+      "memory_service_cycles": 2,
+      "bank_deferrals": 0,
+      "name": "divergence",
+      "checked_memory_words": 256
+    },
+    {
+      "id": 2,
+      "cycles": 31,
+      "issued": 14,
+      "lane_slots": 112,
+      "memory_requests": 32,
+      "memory_service_cycles": 18,
+      "bank_deferrals": 56,
+      "name": "bank_conflict",
+      "checked_memory_words": 256
+    },
+    {
+      "id": 3,
+      "cycles": 28,
+      "issued": 20,
+      "lane_slots": 160,
+      "memory_requests": 80,
+      "memory_service_cycles": 10,
+      "bank_deferrals": 0,
+      "name": "dot2",
+      "checked_memory_words": 256
+    },
+    {
+      "id": 4,
+      "cycles": 34,
+      "issued": 32,
+      "lane_slots": 176,
+      "memory_requests": 16,
+      "memory_service_cycles": 2,
+      "bank_deferrals": 0,
+      "name": "nested_masks",
+      "checked_memory_words": 256
+    },
+    {
+      "id": 5,
+      "cycles": 18,
+      "issued": 16,
+      "lane_slots": 128,
+      "memory_requests": 16,
+      "memory_service_cycles": 2,
+      "bank_deferrals": 0,
+      "name": "bitwise",
+      "checked_memory_words": 256
+    },
+    {
+      "id": 6,
+      "cycles": 3,
+      "issued": 2,
+      "lane_slots": 16,
+      "memory_requests": 0,
+      "memory_service_cycles": 0,
+      "bank_deferrals": 0,
+      "name": "bounds_trap",
+      "checked_memory_words": 256
+    },
+    {
+      "id": 7,
+      "cycles": 1,
+      "issued": 0,
+      "lane_slots": 0,
+      "memory_requests": 0,
+      "memory_service_cycles": 0,
+      "bank_deferrals": 0,
+      "name": "mask_trap",
+      "checked_memory_words": 256
+    }
+  ]
+}
