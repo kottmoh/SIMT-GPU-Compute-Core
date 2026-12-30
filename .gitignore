@@ -1,0 +1,11 @@
+work/
+transcript
+vsim.wlf
+*.vcd
+*.log
+!results/rtl-verification.log
+!results/rtl-waveform.log
+!results/rtl-waveform.vcd
+*.jou
+*.bak
+.DS_Store
